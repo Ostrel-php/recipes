@@ -1,0 +1,14 @@
+{
+    "recipes": {
+        "ostrel-php/ostrel": [
+            "0.1"
+        ]
+    },
+    "branch": "main",
+    "is_contrib": true,
+    "_links": {
+        "repository": "github.com/Ostrel-php/recipes",
+        "origin_template": "{package}:{version}@github.com/Ostrel-php/recipes:main",
+        "recipe_template": "https://api.github.com/repos/Ostrel-php/recipes/contents/{package_dotted}.{version}.json"
+    }
+}
