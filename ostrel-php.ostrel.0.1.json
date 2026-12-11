@@ -47,9 +47,16 @@
                         "    #     max_items_per_page: 500",
                         "    #     page_parameter: page",
                         "    #     items_per_page_parameter: itemsPerPage",
+                        "    #     cursor_parameter: cursor",
                         "",
                         "    # sorting:",
                         "    #     parameter: sort",
+                        "",
+                        "    # versioning:",
+                        "    #     # Path prefix of the routes of a version, enabled by #[ApiVersion]",
+                        "    #     prefix: /v{version}",
+                        "    #     # Deprecated versions, such as '1': { since: '2026-12-01', sunset: '2027-06-30', link: ~ }",
+                        "    #     deprecated: {}",
                         ""
                     ],
                     "executable": false
@@ -64,7 +71,7 @@
                     "executable": false
                 }
             },
-            "ref": "9ac00a2733f2619ba639d3b08e77f7d29bd69c2f"
+            "ref": "0c05d9a6d3f5a5d51b959a4d824a9842c77d928c"
         }
     }
 }
